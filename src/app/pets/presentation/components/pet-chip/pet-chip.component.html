@@ -1,0 +1,11 @@
+<article class="pet-chip flex items-center gap-2 cursor-pointer rounded-full">
+  <p
+    class="text-white bg-gray-700 hover:bg-gray-900 rounded-full px-4 py-1"
+    [ngClass]="{ 'bg-gray-900': selected() }"
+    role="button"
+    tabindex="0"
+    (click)="toggleSelected()"
+  >
+    {{ label() }}
+  </p>
+</article>

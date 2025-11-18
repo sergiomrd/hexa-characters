@@ -1,0 +1,28 @@
+<div class="flex flex-wrap gap-2">
+  <app-character-chip
+    [value]="characterSort.STRENGTH"
+    (toggled)="setSelectedSort($event)"
+    [selected]="selectedSort() === characterSort.STRENGTH"
+  ></app-character-chip>
+  <app-character-chip
+    [value]="characterSort.INTELLIGENCE"
+    (toggled)="setSelectedSort($event)"
+    [selected]="selectedSort() === characterSort.INTELLIGENCE"
+  ></app-character-chip>
+  <app-character-chip
+    [value]="characterSort.AGILITY"
+    (toggled)="setSelectedSort($event)"
+    [selected]="selectedSort() === characterSort.AGILITY"
+  ></app-character-chip>
+  <app-character-chip
+    [value]="characterSort.NAME"
+    (toggled)="setSelectedSort($event)"
+    [selected]="selectedSort() === characterSort.NAME"
+  ></app-character-chip>
+  <app-character-chip
+    [value]="characterSort.CLASS"
+    (toggled)="setSelectedSort($event)"
+    [selected]="selectedSort() === characterSort.CLASS"
+  ></app-character-chip>
+</div>
+

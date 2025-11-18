@@ -1,0 +1,44 @@
+<article class="character-card relative rounded-lg min-w-64 overflow-hidden cursor-pointer">
+  <figure>
+    <img [src]="character().photoUrl" [alt]="character().name" class="w-full h-90 object-cover" />
+  </figure>
+
+  <div class="absolute inset-x-0 p-4 top-0 flex items-end">
+    <h3
+      class="text-white px-2 py-1 text-2xl rounded-lg bg-yellow-700 font-semibold shadow-lg shadow-black-700/50"
+    >
+      {{ character().name }}
+    </h3>
+  </div>
+
+  <div class="absolute inset-0 flex items-end">
+    <div class="flex flex-col gap-2 p-4 w-full h-fu bg-gradient-to-t from-black to-transparent">
+      <app-character-trait
+        [name]="'characters.traits.strength' | translate"
+        [value]="character().strength.toString()"
+      ></app-character-trait>
+      <app-character-trait
+        [name]="'characters.traits.intelligence' | translate"
+        [value]="character().intelligence.toString()"
+      ></app-character-trait>
+      <app-character-trait
+        [name]="'characters.traits.agility' | translate"
+        [value]="character().agility.toString()"
+      ></app-character-trait>
+
+      @if (isMage() || isRanger()) {
+        <app-character-trait
+          [name]="'characters.traits.manaPoints' | translate"
+          [value]="manaPoints()"
+        ></app-character-trait>
+      }
+
+      <app-character-trait
+        [name]="'characters.traits.health' | translate"
+        [value]="'characters.health.values.' + health() | translate"
+        [color]="healthColor()"
+      ></app-character-trait>
+    </div>
+  </div>
+</article>
+

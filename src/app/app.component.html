@@ -1,0 +1,62 @@
+<div class="flex flex-col w-full h-screen gap-4 p-4 md:p-16">
+  <header>
+    @if (canGoBack()) {
+      <button
+        type="button"
+        class="flex justify-center items-center gap-2 cursor-pointer focus:outline-none text-2xl"
+        (click)="goBack()"
+        [attr.aria-label]="'app.buttons.goBack' | translate"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"
+          />
+        </svg>
+
+        <nav>
+          <ul>
+            <li>
+              <p>{{ "app.buttons.goBack" | translate }}</p>
+            </li>
+          </ul>
+        </nav>
+      </button>
+    }
+
+    <h1 class="text-3xl text-white">{{ "app.title" | translate }}</h1>
+    <h3 class="text-base opacity-80 text-orange-200">
+      {{ "app.description" | translate }}
+    </h3>
+    <div class="flex items-center gap-2">
+      <button
+        type="button"
+        class="text-base cursor-pointer"
+        [attr.aria-label]="'app.aria.switchToEnglish' | translate"
+        (click)="setLanguage('en')"
+      >
+        <span aria-hidden="true">{{ "app.languages.en" | translate }}</span>
+      </button>
+      <button
+        type="button"
+        class="text-base cursor-pointer"
+        [attr.aria-label]="'app.aria.switchToSpanish' | translate"
+        (click)="setLanguage('es')"
+      >
+        <span aria-hidden="true">{{ "app.languages.es" | translate }}</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="flex bg-gray-900 p-4 rounded-lg w-full">
+    <router-outlet></router-outlet>
+  </main>
+</div>

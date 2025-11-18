@@ -1,0 +1,5 @@
+<article class="character-trait">
+  <h3 [ngClass]="[sizeClass()]" class="font-medium text-white">{{ name() }}</h3>
+  <p [ngClass]="[sizeClass(), colorClass()]">{{ value() }}</p>
+</article>
+

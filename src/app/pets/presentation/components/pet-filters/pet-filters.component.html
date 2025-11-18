@@ -1,0 +1,54 @@
+<article class="flex flex-col gap-4 bg-gray-800 p-4 rounded-lg">
+  <div class="flex gap-2 items-center">
+    <svg
+      class="flex items-center justify-center w-6 h-6 text-gray-800 dark:text-white"
+      aria-hidden="true"
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 0 20 20"
+    >
+      <path
+        stroke="currentColor"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="2"
+        d="M4 12.25V1m0 11.25a2.25 2.25 0 0 0 0 4.5m0-4.5a2.25 2.25 0 0 1 0 4.5M4 19v-2.25m6-13.5V1m0 2.25a2.25 2.25 0 0 0 0 4.5m0-4.5a2.25 2.25 0 0 1 0 4.5M10 19V7.75m6 4.5V1m0 11.25a2.25 2.25 0 1 0 0 4.5 2.25 2.25 0 0 0 0-4.5ZM16 19v-2"
+      />
+    </svg>
+
+    <p class="text-white text-2xl font-bold">{{ "pets.filters.title" | translate }}</p>
+  </div>
+
+  <div class="flex gap-2 flex-wrap">
+    <app-pet-chip
+      [label]="'pets.filters.options.weight' | translate"
+      [value]="petSort.WEIGHT"
+      (toggled)="setSelectedSort($event)"
+      [selected]="selectedSort()?.by === petSort.WEIGHT"
+    ></app-pet-chip>
+    <app-pet-chip
+      [label]="'pets.filters.options.height' | translate"
+      [value]="petSort.HEIGHT"
+      (toggled)="setSelectedSort($event)"
+      [selected]="selectedSort()?.by === petSort.HEIGHT"
+    ></app-pet-chip>
+    <app-pet-chip
+      [label]="'pets.filters.options.length' | translate"
+      [value]="petSort.LENGTH"
+      (toggled)="setSelectedSort($event)"
+      [selected]="selectedSort()?.by === petSort.LENGTH"
+    ></app-pet-chip>
+    <app-pet-chip
+      [label]="'pets.filters.options.name' | translate"
+      [value]="petSort.NAME"
+      (toggled)="setSelectedSort($event)"
+      [selected]="selectedSort()?.by === petSort.NAME"
+    ></app-pet-chip>
+    <app-pet-chip
+      [label]="'pets.filters.options.kind' | translate"
+      [value]="petSort.KIND"
+      (toggled)="setSelectedSort($event)"
+      [selected]="selectedSort()?.by === petSort.KIND"
+    ></app-pet-chip>
+  </div>
+</article>

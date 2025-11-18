@@ -1,0 +1,68 @@
+{
+  "app": {
+    "title": "RPG Characters",
+    "description": "The site where your characters are waiting for you!",
+    "languages": {
+      "en": "English",
+      "es": "Spanish"
+    },
+    "buttons": {
+      "goBack": "Go back"
+    },
+    "aria": {
+      "switchToEnglish": "Switch to English",
+      "switchToSpanish": "Switch to Spanish"
+    }
+  },
+  "characters": {
+    "list": {
+      "title": "Characters List",
+      "loading": "Loading characters...",
+      "loadingMore": "Loading more...",
+      "noCharactersFound": "No characters found",
+      "error": "Error loading characters: {{error}}",
+      "button": {
+        "characterOfTheDay": "Character of the Day",
+        "loadMore": "Load More"
+      }
+    },
+    "detail": {
+      "title": "Character Detail",
+      "loading": "Loading character...",
+      "error": "Error loading character: {{error}}",
+      "back": "Back",
+      "description": "Description"
+    },
+    "traits": {
+      "strength": "Strength",
+      "intelligence": "Intelligence",
+      "agility": "Agility",
+      "manaPoints": "Mana Points",
+      "health": "Health"
+    },
+    "health": {
+      "values": {
+        "UNHEALTHY": "Unhealthy",
+        "HEALTHY": "Healthy",
+        "VERY_HEALTHY": "Very Healthy"
+      }
+    },
+    "sort": {
+      "strength": "Strength",
+      "intelligence": "Intelligence",
+      "agility": "Agility",
+      "name": "Name",
+      "class": "Class"
+    },
+    "filters": {
+      "title": "Filters",
+      "options": {
+        "strength": "Strength",
+        "intelligence": "Intelligence",
+        "agility": "Agility",
+        "name": "Name",
+        "class": "Class"
+      }
+    }
+  }
+}

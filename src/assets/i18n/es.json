@@ -1,0 +1,68 @@
+{
+  "app": {
+    "title": "Personajes RPG",
+    "description": "¡El sitio donde tus personajes te están esperando!",
+    "languages": {
+      "en": "Inglés",
+      "es": "Español"
+    },
+    "buttons": {
+      "goBack": "Volver"
+    },
+    "aria": {
+      "switchToEnglish": "Cambiar a inglés",
+      "switchToSpanish": "Cambiar a español"
+    }
+  },
+  "characters": {
+    "list": {
+      "title": "Lista de Personajes",
+      "loading": "Cargando personajes...",
+      "loadingMore": "Cargando más...",
+      "noCharactersFound": "No se encontraron personajes",
+      "error": "Error al cargar personajes: {{error}}",
+      "button": {
+        "characterOfTheDay": "Personaje del Día",
+        "loadMore": "Cargar Más"
+      }
+    },
+    "detail": {
+      "title": "Detalle del Personaje",
+      "loading": "Cargando personaje...",
+      "error": "Error al cargar personaje: {{error}}",
+      "back": "Volver",
+      "description": "Descripción"
+    },
+    "traits": {
+      "strength": "Fuerza",
+      "intelligence": "Inteligencia",
+      "agility": "Agilidad",
+      "manaPoints": "Puntos de Maná",
+      "health": "Salud"
+    },
+    "health": {
+      "values": {
+        "UNHEALTHY": "Enfermo",
+        "HEALTHY": "Saludable",
+        "VERY_HEALTHY": "Muy Saludable"
+      }
+    },
+    "sort": {
+      "strength": "Fuerza",
+      "intelligence": "Inteligencia",
+      "agility": "Agilidad",
+      "name": "Nombre",
+      "class": "Clase"
+    },
+    "filters": {
+      "title": "Filtros",
+      "options": {
+        "strength": "Fuerza",
+        "intelligence": "Inteligencia",
+        "agility": "Agilidad",
+        "name": "Nombre",
+        "class": "Clase"
+      }
+    }
+  }
+}

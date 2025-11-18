@@ -1,0 +1,52 @@
+<div class="relative flex flex-col gap-4 w-full">
+  <app-character-filters></app-character-filters>
+
+  <button
+    class="bg-gray-500 text-white px-2 py-1 rounded-md hover:bg-gray-600 opacity-90 cursor-pointer"
+    (click)="loadCharacterOfTheDay()"
+  >
+    {{ "characters.list.button.characterOfTheDay" | translate }}
+  </button>
+
+  @if (viewModel().error) {
+    <div class="flex items-center justify-center h-full">
+      <p class="text-red-500">
+        {{ "characters.list.error" | translate: { error: viewModel().error } }}
+      </p>
+    </div>
+  } @else if (viewModel().loading) {
+    <div class="flex items-center justify-center h-full">
+      <p class="text-gray-500">{{ "characters.list.loading" | translate }}</p>
+    </div>
+  } @else if (viewModel().characters.length === 0) {
+    <div class="flex items-center justify-center h-full">
+      <p class="text-gray-500">{{ "characters.list.noCharactersFound" | translate }}</p>
+    </div>
+  } @else {
+    <section class="flex flex-col gap-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 w-full">
+        @for (character of viewModel().characters; track $index + "-" + character.id) {
+          <app-character-card
+            [character]="character"
+            (click)="navigateToDetail(character.id)"
+          ></app-character-card>
+        }
+      </div>
+    </section>
+    @if (viewModel().characters.length >= viewModel().maxCharactersPerPage) {
+      <div class="absolute bottom-[-10px] left-0 right-0 flex items-center justify-center">
+        <button
+          class="bg-blue-500 text-white px-4 py-2 rounded-md opacity-90 hover:opacity-100 transition-opacity duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+          (click)="loadMoreCharacters()"
+          [disabled]="viewModel().loadingMore"
+        >
+          @if (viewModel().loadingMore) {
+            {{ "characters.list.loadingMore" | translate }}
+          } @else {
+            {{ "characters.list.button.loadMore" | translate }}
+          }
+        </button>
+      </div>
+    }
+  }
+</div>
