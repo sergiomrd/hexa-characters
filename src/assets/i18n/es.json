@@ -20,9 +20,11 @@
       "loading": "Cargando personajes...",
       "loadingMore": "Cargando más...",
       "noCharactersFound": "No se encontraron personajes",
+      "noPetsFound": "No se encontraron personajes",
       "error": "Error al cargar personajes: {{error}}",
       "button": {
         "characterOfTheDay": "Personaje del Día",
+        "petOfTheDay": "Personaje del Día",
         "loadMore": "Cargar Más"
       }
     },
@@ -30,15 +32,21 @@
       "title": "Detalle del Personaje",
       "loading": "Cargando personaje...",
       "error": "Error al cargar personaje: {{error}}",
+      "noPetFound": "No se encontró el personaje",
       "back": "Volver",
-      "description": "Descripción"
+      "description": "Descripción",
+      "descriptionTitle": "Descripción"
     },
     "traits": {
       "strength": "Fuerza",
       "intelligence": "Inteligencia",
       "agility": "Agilidad",
       "manaPoints": "Puntos de Maná",
-      "health": "Salud"
+      "health": "Salud",
+      "weight": "Peso",
+      "height": "Altura",
+      "length": "Longitud",
+      "numberOfLives": "Número de Vidas"
     },
     "health": {
       "values": {
@@ -52,7 +60,11 @@
       "intelligence": "Inteligencia",
       "agility": "Agilidad",
       "name": "Nombre",
-      "class": "Clase"
+      "class": "Clase",
+      "weight": "Peso",
+      "height": "Altura",
+      "length": "Longitud",
+      "kind": "Tipo"
     },
     "filters": {
       "title": "Filtros",
@@ -61,8 +73,15 @@
         "intelligence": "Inteligencia",
         "agility": "Agilidad",
         "name": "Nombre",
-        "class": "Clase"
+        "class": "Clase",
+        "weight": "Peso",
+        "height": "Altura",
+        "length": "Longitud",
+        "kind": "Tipo"
       }
+    },
+    "detail": {
+      "descriptionTitle": "Descripción"
     }
   }
 }

@@ -4,8 +4,8 @@ import { Observable, of } from "rxjs";
 
 const TRANSLATIONS_EN = {
   app: {
-    title: "Fever Pets",
-    description: "The site where your pets are waiting for you!",
+    title: "Hexa Characters",
+    description: "The site where your hexa characters are waiting for you!",
     languages: {
       en: "English",
       es: "Spanish",

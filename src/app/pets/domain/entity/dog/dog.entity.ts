@@ -1,18 +1,18 @@
-import { PetKind } from "../../enums/pet-kind.enum";
-import { PetKindType } from "../../types/pet-kind.type";
-import { Pet } from "../pet/pet.entity";
+import { HexaCharacterKind } from "../../enums/hexa-character-kind.enum";
+import { HexaCharacterKindType } from "../../types/hexa-character-kind.type";
+import { HexaCharacter } from "../hexa-character/hexa-character.entity";
 import { DogBase } from "./dog.interface";
 
-export class Dog extends Pet {
+export class Dog extends HexaCharacter {
   constructor(init: DogBase) {
     super(init);
   }
 
-  kind(): PetKindType {
-    return PetKind.DOG;
+  kind(): HexaCharacterKindType {
+    return HexaCharacterKind.DOG;
   }
 
-  static isDog(pet: Pet): pet is Dog {
-    return pet instanceof Dog;
+  static isDog(hexaCharacter: HexaCharacter): hexaCharacter is Dog {
+    return hexaCharacter instanceof Dog;
   }
 }

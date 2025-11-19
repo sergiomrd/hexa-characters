@@ -1,0 +1,19 @@
+<section class="flex flex-col gap-4">
+  @if (viewModel().error) {
+    <div class="flex items-center justify-center h-full">
+      <p class="text-red-500">
+        {{ "characters.detail.error" | translate: { error: viewModel().error } }}
+      </p>
+    </div>
+  } @else if (viewModel().loading) {
+    <div class="flex items-center justify-center h-full">
+      <p class="text-gray-500">{{ "characters.detail.loading" | translate }}</p>
+    </div>
+  } @else if (viewModel().hexaCharacter) {
+    <app-pet-widget [pet]="viewModel().hexaCharacter!"></app-pet-widget>
+  } @else {
+    <div class="flex items-center justify-center h-full">
+      <p class="text-gray-500">{{ "characters.detail.noPetFound" | translate }}</p>
+    </div>
+  }
+</section>

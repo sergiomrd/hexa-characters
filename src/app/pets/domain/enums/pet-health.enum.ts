@@ -1,5 +1,0 @@
-export enum PetHealth {
-  UNHEALTHY = "UNHEALTHY",
-  HEALTHY = "HEALTHY",
-  VERY_HEALTHY = "VERY_HEALTHY",
-}

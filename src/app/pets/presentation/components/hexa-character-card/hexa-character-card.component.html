@@ -1,0 +1,43 @@
+<article class="pet-card relative rounded-lg min-w-64 overflow-hidden cursor-pointer">
+  <figure>
+    <img [src]="pet().photoUrl" [alt]="pet().name" class="w-full h-90 object-cover" />
+  </figure>
+
+  <div class="absolute inset-x-0 p-4 top-0 flex items-end">
+    <h3
+      class="text-white px-2 py-1 text-2xl rounded-lg bg-yellow-700 font-semibold shadow-lg shadow-black-700/50"
+    >
+      {{ pet().name }}
+    </h3>
+  </div>
+
+  <div class="absolute inset-0 flex items-end">
+    <div class="flex flex-col gap-2 p-4 w-full h-fu bg-gradient-to-t from-black to-transparent">
+      <app-pet-trait
+        [name]="'characters.traits.weight' | translate"
+        [value]="pet().weight + ' kg'"
+      ></app-pet-trait>
+      <app-pet-trait
+        [name]="'characters.traits.height' | translate"
+        [value]="pet().height + ' cm'"
+      ></app-pet-trait>
+      <app-pet-trait
+        [name]="'characters.traits.length' | translate"
+        [value]="pet().length + ' cm'"
+      ></app-pet-trait>
+
+      @if (isCat()) {
+        <app-pet-trait
+          [name]="'characters.traits.numberOfLives' | translate"
+          [value]="lives()"
+        ></app-pet-trait>
+      }
+
+      <app-pet-trait
+        [name]="'characters.traits.health' | translate"
+        [value]="'characters.health.values.' + health() | translate"
+        [color]="healthColor()"
+      ></app-pet-trait>
+    </div>
+  </div>
+</article>

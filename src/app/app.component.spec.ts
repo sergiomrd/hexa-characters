@@ -17,16 +17,16 @@ describe("AppComponent", () => {
     expect(app).toBeTruthy();
   });
 
-  it(`should have the 'Fever Pets' title`, () => {
+  it(`should have the 'Hexa Characters' title`, () => {
     const fixture = TestBed.createComponent(AppComponent);
     const app = fixture.componentInstance;
-    expect(app.title).toEqual("Fever Pets");
+    expect(app.title).toEqual("Hexa Characters");
   });
 
   it("should render title", () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector("h1")?.textContent).toContain("Fever Pets");
+    expect(compiled.querySelector("h1")?.textContent).toContain("Hexa Characters");
   });
 });

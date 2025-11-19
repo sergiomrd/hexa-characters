@@ -20,9 +20,11 @@
       "loading": "Loading characters...",
       "loadingMore": "Loading more...",
       "noCharactersFound": "No characters found",
+      "noPetsFound": "No characters found",
       "error": "Error loading characters: {{error}}",
       "button": {
         "characterOfTheDay": "Character of the Day",
+        "petOfTheDay": "Character of the Day",
         "loadMore": "Load More"
       }
     },
@@ -30,15 +32,21 @@
       "title": "Character Detail",
       "loading": "Loading character...",
       "error": "Error loading character: {{error}}",
+      "noPetFound": "No character found",
       "back": "Back",
-      "description": "Description"
+      "description": "Description",
+      "descriptionTitle": "Description"
     },
     "traits": {
       "strength": "Strength",
       "intelligence": "Intelligence",
       "agility": "Agility",
       "manaPoints": "Mana Points",
-      "health": "Health"
+      "health": "Health",
+      "weight": "Weight",
+      "height": "Height",
+      "length": "Length",
+      "numberOfLives": "Number of Lives"
     },
     "health": {
       "values": {
@@ -52,7 +60,11 @@
       "intelligence": "Intelligence",
       "agility": "Agility",
       "name": "Name",
-      "class": "Class"
+      "class": "Class",
+      "weight": "Weight",
+      "height": "Height",
+      "length": "Length",
+      "kind": "Kind"
     },
     "filters": {
       "title": "Filters",
@@ -61,8 +73,15 @@
         "intelligence": "Intelligence",
         "agility": "Agility",
         "name": "Name",
-        "class": "Class"
+        "class": "Class",
+        "weight": "Weight",
+        "height": "Height",
+        "length": "Length",
+        "kind": "Kind"
       }
+    },
+    "detail": {
+      "descriptionTitle": "Description"
     }
   }
 }

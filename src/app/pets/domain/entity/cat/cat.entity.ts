@@ -1,9 +1,9 @@
-import { PetKind } from "../../enums/pet-kind.enum";
-import { PetKindType } from "../../types/pet-kind.type";
-import { Pet } from "../pet/pet.entity";
+import { HexaCharacterKind } from "../../enums/hexa-character-kind.enum";
+import { HexaCharacterKindType } from "../../types/hexa-character-kind.type";
+import { HexaCharacter } from "../hexa-character/hexa-character.entity";
 import { CatBase } from "./cat.interface";
 
-export class Cat extends Pet {
+export class Cat extends HexaCharacter {
   private readonly _numberOfLives: number;
 
   constructor(init: CatBase) {
@@ -15,11 +15,11 @@ export class Cat extends Pet {
     return this._numberOfLives;
   }
 
-  kind(): PetKindType {
-    return PetKind.CAT;
+  kind(): HexaCharacterKindType {
+    return HexaCharacterKind.CAT;
   }
 
-  static isCat(pet: Pet): pet is Cat {
-    return pet instanceof Cat;
+  static isCat(hexaCharacter: HexaCharacter): hexaCharacter is Cat {
+    return hexaCharacter instanceof Cat;
   }
 }

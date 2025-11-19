@@ -1,5 +1,5 @@
 import { Pipe, PipeTransform } from "@angular/core";
-import { PetHealth } from "../../../domain/enums/pet-health.enum";
+import { HexaCharacterHealth } from "../../../domain/enums/hexa-character-health.enum";
 
 @Pipe({
   name: "healthColor",
@@ -7,11 +7,11 @@ import { PetHealth } from "../../../domain/enums/pet-health.enum";
   standalone: true,
 })
 export class HealthColorPipe implements PipeTransform {
-  transform(value: PetHealth): string {
-    const map: Record<PetHealth, string> = {
-      [PetHealth.UNHEALTHY]: "red",
-      [PetHealth.HEALTHY]: "yellow",
-      [PetHealth.VERY_HEALTHY]: "green",
+  transform(value: HexaCharacterHealth): string {
+    const map: Record<HexaCharacterHealth, string> = {
+      [HexaCharacterHealth.UNHEALTHY]: "red",
+      [HexaCharacterHealth.HEALTHY]: "yellow",
+      [HexaCharacterHealth.VERY_HEALTHY]: "green",
     };
 
     return map[value] ?? "gray";

@@ -1,6 +1,6 @@
-import { PetBase } from "../pet/pet.interface";
-import { PetKind } from "../../enums/pet-kind.enum";
+import { HexaCharacterBase } from "../hexa-character/hexa-character.interface";
+import { HexaCharacterKind } from "../../enums/hexa-character-kind.enum";
 
-export interface DogBase extends PetBase {
-  kind: PetKind.DOG;
+export interface DogBase extends HexaCharacterBase {
+  kind: HexaCharacterKind.DOG;
 }
