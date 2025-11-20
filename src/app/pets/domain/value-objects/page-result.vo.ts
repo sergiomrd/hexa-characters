@@ -1,4 +1,3 @@
-
 export class PageResult<T> {
   private readonly _items: T[];
   private readonly _total: number;

@@ -1,16 +1,16 @@
 import { HttpClientTestingModule, HttpTestingController } from "@angular/common/http/testing";
 import { TestBed } from "@angular/core/testing";
-import { PageResult } from "../../../domain/value-objects/page-result.vo";
-import { createMockPagination, createMockSort } from "../../../application/testing/mocks/pagination.mock";
-import { HexaCharacter } from "../../../domain/entity/hexa-character/hexa-character.entity";
-import { HexaCharacterSortStats } from "../../../shared/application/interfaces/hexa-character-sort.interface";
+import { PageResult } from "../../domain/value-objects/page-result.vo";
+import { createMockPagination, createMockSort } from "../../application/testing/mocks/pagination.mock";
+import { HexaCharacter } from "../../domain/entity/hexa-character/hexa-character.entity";
+import { HexaCharacterSortStats } from "../../shared/application/interfaces/hexa-character-sort.interface";
 import { createMockPetDto, mockPetDto, mockPetDto2 } from "../testing/mocks/hexa-character-dto.mock";
 import { HexaCharacterHttpAdapter } from "./hexa-character-http.adapter";
 
 describe("HexaCharacterHttpAdapter", () => {
   let adapter: HexaCharacterHttpAdapter;
   let httpMock: HttpTestingController;
-  const baseUrl = "https://my-json-server.typicode.com/Feverup/fever_pets_data";
+  const baseUrl = "http://localhost:3000";
 
   beforeEach(() => {
     TestBed.configureTestingModule({

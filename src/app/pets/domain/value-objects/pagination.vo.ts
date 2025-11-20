@@ -1,4 +1,3 @@
-
 export class Pagination {
   private readonly _page: number;
   private readonly _size: number;

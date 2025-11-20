@@ -17,12 +17,13 @@
       <p class="text-gray-500">{{ "characters.detail.loading" | translate }}</p>
     </div>
   } @else if (viewModel().character) {
-    @let character = viewModel().character;
+    @let character = viewModel().character!;
     <app-character-widget [character]="character"></app-character-widget>
     <div class="bg-gray-800 p-4 rounded-lg">
-      <h2 class="text-white text-xl font-bold mb-2">{{ "characters.detail.description" | translate }}</h2>
+      <h2 class="text-white text-xl font-bold mb-2">
+        {{ "characters.detail.description" | translate }}
+      </h2>
       <p class="text-gray-300">{{ character.description }}</p>
     </div>
   }
 </div>
-

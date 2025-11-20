@@ -13,7 +13,7 @@ import { HexaCharacterMapper } from "../mappers/hexa-character.mapper";
 @Injectable()
 export class HexaCharacterHttpAdapter implements HexaCharactersRepositoryPort {
   private readonly http = inject(HttpClient);
-  private readonly baseUrl = "https://my-json-server.typicode.com/Feverup/fever_pets_data";
+  private readonly baseUrl = "http://localhost:3000";
 
   listHexaCharacters(pagination: Pagination, sort: Sort | null): Observable<PageResult<HexaCharacter>> {
     const sortParam = sort ? sort.by : null;

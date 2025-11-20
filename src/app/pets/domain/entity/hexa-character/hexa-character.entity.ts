@@ -1,5 +1,5 @@
-import { HexaCharacterKindType } from "../../types/pet-kind.type";
-import { HexaCharacterBase } from "./pet.interface";
+import { HexaCharacterKindType } from "../../types/hexa-character-kind.type";
+import { HexaCharacterBase } from "./hexa-character.interface";
 
 export abstract class HexaCharacter {
   private readonly _id: number;

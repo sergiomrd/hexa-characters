@@ -1,4 +1,3 @@
-
 export class Sort {
   private readonly _by: string;
 
